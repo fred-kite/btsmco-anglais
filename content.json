@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "L’anglais, votre prochain avantage | BTS MCO",
+    "description": "Un anglais concret pour réussir le BTS MCO, évoluer dans le commerce et ouvrir son quotidien au monde.",
+    "updated": "2026-12-05"
+  },
+  "hero": {
+    "eyebrow": "BTS MCO · LANGUES & TERRAIN",
+    "title": "Le commerce ne s’arrête pas à la frontière.",
+    "intro": "Un client en voyage, une marque internationale, une fiche produit à traduire, une équipe à coordonner : l’anglais transforme les situations du quotidien en occasions d’agir.",
+    "cta": "Voir où ça vous mène",
+    "note": "Pas besoin d’être bilingue pour commencer. Il faut pouvoir comprendre, répondre et progresser."
+  },
+  "proof": [
+    {"value":"530","label":"score EF EPI de la France","detail":"Résultat national de l’édition consultée ; un repère, pas une note scolaire.","source":"ef"},
+    {"value":"84,4 %","label":"des internautes français ont acheté en ligne en 2024","detail":"Parmi les personnes ayant utilisé Internet au cours des 12 derniers mois.","source":"eurostat"},
+    {"value":"49,5 %","label":"des sites dont la langue est connue utilisent l’anglais","detail":"Mesure mondiale W3Techs, relevée le 4 décembre 2026.","source":"w3techs"}
+  ],
+  "sections": {
+    "bts": {
+      "eyebrow":"01 · FORMATION & EXAMEN",
+      "title":"L’anglais est déjà dans le métier.",
+      "text":"En BTS MCO, on apprend à développer la relation client, conseiller, animer l’offre et gérer l’activité. L’anglais vous donne les moyens de mettre ces compétences en action quand le client, le fournisseur ou la ressource change de langue.",
+      "cards":[
+        {"tag":"ÉCRIT · COMPRENDRE","title":"Repérer l’essentiel","text":"Lire un article sur le commerce, une consigne ou un document professionnel et en restituer les idées clés en français."},
+        {"tag":"ÉCRIT · PRODUIRE","title":"Écrire pour agir","text":"Rédiger un courriel, une réponse client, une note ou un bref rapport avec le ton et les informations adaptés."},
+        {"tag":"ORAL · INTERAGIR","title":"Écouter, présenter, rebondir","text":"Comprendre un document audio, en rendre compte puis défendre une idée et répondre à des questions en anglais."}
+      ],
+      "callout":"Cap attendu en LVA : B2 du CECRL. L’épreuve de langue évalue compréhension écrite, expression écrite, compréhension orale et expression / interaction orales. Vérifiez les modalités applicables à votre session auprès de votre établissement."
+    },
+    "career": {
+      "eyebrow":"02 · CARRIÈRE & OPPORTUNITÉS",
+      "title":"Du rayon au management : l’anglais suit votre trajectoire.",
+      "text":"Une langue de travail aide à accueillir, clarifier un besoin, traiter une réclamation, lire une documentation fournisseur ou partager des résultats avec une équipe. Ce n’est pas une promesse automatique de poste ou de salaire : c’est une compétence supplémentaire à valoriser.",
+      "roles":["Conseiller·ère de vente","Responsable adjoint·e","Manager d’unité commerciale","E-commerce & marketplaces","Relation client","Tourisme & accueil"],
+      "quote":"“Could you tell me what you’re looking for?” — Une question simple peut changer l’accueil d’un client."
+    },
+    "life": {
+      "eyebrow":"03 · HORS DU MAGASIN",
+      "title":"Voyager, choisir, comprendre — en autonomie.",
+      "text":"Réserver un séjour, demander son chemin, comprendre les avis et comparatifs, regarder une série sans attendre le doublage, rencontrer d’autres personnes : l’anglais sert aussi à vivre plus librement ses envies.",
+      "chips":["Voyages sans stress","Culture & musique","Communautés en ligne","Achats mieux informés","Rencontres internationales"]
+    },
+    "charts": {
+      "eyebrow":"04 · LES CHIFFRES EN CONTEXTE",
+      "title":"Trois repères. Trois portes d’entrée.",
+      "text":"Les données ci-dessous parlent de niveau observé, de pratiques numériques et de langue du Web — pas d’un rendement salarial individuel.",
+      "tabs":["Repères France & Web","Panorama e-commerce UE"],
+      "caption":"Sélection de chiffres sourcés — définitions et périmètres précisés dans les sources."
+    },
+    "faq": {
+      "eyebrow":"05 · FAQ / IDÉES REÇUES",
+      "title":"On répond franchement.",
+      "items":[
+        {"q":"“Je ne serai jamais bilingue.” Est-ce que ça vaut quand même le coup ?","a":"Oui. En magasin, comprendre une demande, expliquer une taille ou proposer une solution utile compte davantage qu’un accent parfait. Les automatismes se construisent par petites situations répétées."},
+        {"q":"Est-ce que l’anglais garantit un meilleur salaire ?","a":"Non. Le salaire dépend du poste, du secteur, de l’expérience, de la région et de nombreux autres facteurs. On ne présente pas ici de prime salariale non vérifiée. L’anglais peut élargir les situations et les postes auxquels vous pouvez contribuer."},
+        {"q":"Est-ce réservé aux grandes enseignes ?","a":"Non. Un commerce indépendant peut accueillir des visiteurs, vendre en ligne ou acheter auprès de fournisseurs internationaux. Les besoins varient : l’anglais professionnel utile est celui qui répond à votre contexte."},
+        {"q":"Je bloque à l’oral : par quoi commencer ?","a":"Préparez trois phrases d’accueil, une question de clarification et une formule pour demander de répéter. Entraînez-vous en duo et ajoutez une nouvelle expression chaque semaine."}
+      ]
+    }
+  },
+  "chartData": {
+    "indicators": [
+      {"label":"EF EPI France · score","value":530,"max":700,"unit":"points","source":"ef"},
+      {"label":"Achats en ligne · France 2024","value":84.37,"max":100,"unit":"%","source":"eurostat"},
+      {"label":"Sites en anglais · 04/12/2026","value":49.5,"max":100,"unit":"%","source":"w3techs"}
+    ],
+    "ecommerce": {
+      "labels":["France","UE-27","Allemagne","Espagne","Italie","Pays-Bas"],
+      "values":[84.37,76.58,82.53,71.54,59.60,94.42],
+      "definition":"Part des personnes ayant utilisé Internet au cours des 12 derniers mois et ayant acheté en ligne au cours des 12 derniers mois (2024)."
+    }
+  },
+  "sources": [
+    {"id":"ef","name":"EF English Proficiency Index — France","url":"https://www.ef.fr/epi/regions/europe/france/","detail":"Fiche EF France affichant un score de 530 (rang mondial 36 sur la page consultée). L’EF EPI est un indice établi à partir des résultats de tests EF ; ce n’est pas une mesure exhaustive de toute la population."},
+    {"id":"eurostat","name":"Eurostat — E-commerce statistics for individuals (2024)","url":"https://ec.europa.eu/eurostat/statistics-explained/images/b/b1/E-commerce_statistics_for_individuals_-graphs_tables_2024-v4.xlsx","detail":"Tableau 1 : France 84,37 %, UE 76,58 %, Allemagne 82,53 %, Espagne 71,54 %, Italie 59,60 %, Pays-Bas 94,42 %. Population : personnes ayant utilisé Internet dans les 12 derniers mois ; achats dans les 12 derniers mois."},
+    {"id":"eurostat-api","name":"Eurostat Data Browser — achats Internet","url":"https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ib20/default/table?lang=en","detail":"Jeu officiel isoc_ec_ib20, données annuelles sur les achats Internet des particuliers."},
+    {"id":"w3techs","name":"W3Techs — Content Languages","url":"https://w3techs.com/technologies/overview/content_language","detail":"Au 4 décembre 2026, l’anglais est utilisé sur 49,5 % des sites dont W3Techs connaît la langue de contenu. Pourcentage des sites analysés, pas de l’ensemble des pages Web."},
+    {"id":"referentiel","name":"Référentiel BTS MCO — définition des épreuves E2","url":"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044332253","detail":"Texte officiel du diplôme et des compétences langagières. Les règles d’examen peuvent être précisées selon la session ; se référer aux textes en vigueur."},
+    {"id":"bc","name":"British Council — The English Effect","url":"https://www.britishcouncil.org/sites/default/files/english-effect-report-v2.pdf","detail":"Rapport de 2013 citant notamment une enquête EIU de 2012 et des exemples internationaux. Ancien rapport et contextes spécifiques : ne pas extrapoler ses chiffres à la France ou aux salaires actuels."}
+  ],
+  "footer":"Une langue se construit en situation. Choisissez une phrase utile aujourd’hui, et réutilisez-la demain."
+}

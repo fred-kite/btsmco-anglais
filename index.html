@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe8">
+  <title>Chargement… | BTS MCO & anglais</title>
+  <meta name="description" content="L’anglais, un outil concret pour le BTS MCO, le commerce et le quotidien.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="topline"><a class="brand" href="#top"><span class="brand-mark">M.</span><span>BTS MCO <i>×</i> ENGLISH</span></a><span class="top-note">THE FLOOR IS YOURS <span class="live-dot"></span></span></div>
+  <nav class="nav" aria-label="Navigation principale"><a href="#bts">La formation</a><a href="#career">La carrière</a><a href="#life">Le quotidien</a><a href="#numbers">Les chiffres</a><a href="#faq">FAQ</a></nav>
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy"><p class="eyebrow" data-bind="hero.eyebrow"></p><h1 data-bind="hero.title"></h1><p class="hero-intro" data-bind="hero.intro"></p><a class="button" href="#bts"><span data-bind="hero.cta"></span><span aria-hidden="true">↘</span></a><p class="tiny-note"><span class="asterisk">✳</span><span data-bind="hero.note"></span></p></div>
+      <div class="hero-art" aria-label="Illustration typographique autour d’un magasin et des échanges internationaux"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="shelf shelf-one"></div><div class="shelf shelf-two"></div><div class="product product-a">HELLO<br><b>THERE</b></div><div class="product product-b">OPEN<br><b>MINDS</b></div><div class="product product-c">GOOD<br><b>DEAL</b></div><div class="hero-stamp">ENGLISH<br>IN ACTION<br><span>↗</span></div><div class="art-caption">CUSTOMER FIRST / WORLD READY</div></div>
+      <div class="hero-index">01 — 05<br>FIELD NOTES</div>
+    </section>
+    <section class="proof-band" aria-label="Chiffres clés"><div class="proof-inner" id="proof"></div></section>
+    <section class="content-section section-wrap" id="bts"><header class="section-heading"><p class="eyebrow" data-bind="sections.bts.eyebrow"></p><h2 data-bind="sections.bts.title"></h2><p class="section-lead" data-bind="sections.bts.text"></p></header><div class="skill-grid" id="bts-cards"></div><aside class="exam-note"><span class="note-icon">↗</span><p data-bind="sections.bts.callout"></p></aside></section>
+    <section class="career-section" id="career"><div class="section-wrap career-layout"><header class="section-heading light"><p class="eyebrow" data-bind="sections.career.eyebrow"></p><h2 data-bind="sections.career.title"></h2><p class="section-lead" data-bind="sections.career.text"></p><blockquote data-bind="sections.career.quote"></blockquote></header><div class="career-right"><div class="career-label">POSSIBLE NEXT MOVES <span>↗</span></div><div id="roles" class="role-list"></div><div class="career-foot">MCO SKILLS, GLOBAL CONTEXT<br>NO TWO CAREERS LOOK THE SAME.</div></div></div></section>
+    <section class="life-section section-wrap" id="life"><div class="life-copy"><p class="eyebrow" data-bind="sections.life.eyebrow"></p><h2 data-bind="sections.life.title"></h2><p class="section-lead" data-bind="sections.life.text"></p><div id="chips" class="chip-list"></div></div><div class="life-card"><div class="ticket-top"><span>BOARDING PASS</span><span>EN / EVERYWHERE</span></div><div class="ticket-route"><span>YOU</span><span class="route-line">✦ ─────── ✦</span><span>OUT THERE</span></div><div class="ticket-bottom"><span>GATE: CURIOSITY</span><span>STATUS: OPEN</span></div><div class="ticket-note">Say it. Ask it.<br>Go a little further.</div></div></section>
+    <section class="numbers-section" id="numbers"><div class="section-wrap"><header class="section-heading"><p class="eyebrow" data-bind="sections.charts.eyebrow"></p><h2 data-bind="sections.charts.title"></h2><p class="section-lead" data-bind="sections.charts.text"></p></header><div class="chart-frame"><div class="chart-top"><div><span class="chart-overline">DATA, NOT PROMISES</span><h3 id="chart-title">Repères France & Web</h3></div><div class="chart-controls" role="group" aria-label="Choisir les données"><button class="chart-tab active" data-chart="indicators" type="button">01 <span>REPÈRES</span></button><button class="chart-tab" data-chart="ecommerce" type="button">02 <span>E-COMMERCE</span></button></div></div><div class="canvas-wrap"><canvas id="data-chart" aria-label="Graphique comparatif des indicateurs d’anglais et d’e-commerce" role="img"></canvas><div id="chart-fallback" class="chart-fallback" hidden></div></div><p class="chart-definition" id="chart-definition"></p><p class="chart-caption" data-bind="sections.charts.caption"></p></div><div id="source-list" class="source-list" aria-label="Sources et méthodologie"></div></div></section>
+    <section class="faq-section section-wrap" id="faq"><header class="section-heading"><p class="eyebrow" data-bind="sections.faq.eyebrow"></p><h2 data-bind="sections.faq.title"></h2></header><div id="faq-list" class="faq-list"></div></section>
+  </main>
+  <footer class="footer"><div class="footer-mark">M.</div><p data-bind="footer"></p><a href="#top">RETOUR EN HAUT ↑</a></footer>
+  <noscript><p class="noscript">Activez JavaScript pour charger le contenu et les graphiques de cette page.</p></noscript>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8607d2a720d14b038279025b2b5a82e5","spa":2}' crossorigin="anonymous"></script>
+</body></html>
